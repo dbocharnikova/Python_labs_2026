@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Гаммы на гитаре",
+    "category": "гитара",
+    "amount": 30,
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Распевка",
+    "category": "вокал",
+    "amount": 15,
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Этюд Черни",
+    "category": "пианино",
+    "amount": 45,
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Баррэ",
+    "category": "гитара",
+    "amount": 20,
+    "completed": true
+  },
+  {
+    "id": 5,
+    "title": "Пианино - гаммы",
+    "category": "пианино",
+    "amount": 25,
+    "completed": false
+  },
+  {
+    "id": 6,
+    "title": "секунды",
+    "category": "гитара",
+    "amount": 60,
+    "completed": false
+  }
+]
